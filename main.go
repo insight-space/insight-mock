@@ -1,6 +1,6 @@
 // Insight Mock：规范驱动的模拟数据生成器——读取任意数据规范（insight-data/dataspecs/{id}/spec.json，
 // 格式见 docs/数据绑定规范.md），按字段类型/枚举生成符合该规范的 JSONL 事件流。
-// 不绑定特定业务（云港 只是默认规范之一）；studio 日志回放与 web 大屏拖拽即用。
+// 不绑定特定业务（logistics-query 只是默认示例规范）；studio 日志回放与 web 大屏拖拽即用。
 //
 // 字段生成策略（按字段特征的自适应启发，非特定业务语义）：
 //   time 键            → 事件时间戳（营业时段到达曲线，按 -start/-end）
